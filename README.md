@@ -1,4 +1,4 @@
-# Shnoor Cloud ☁️
+#  Cloud ☁️
 
 A premium cloud file storage web application similar to Google Drive, built with the MERN stack.
 
